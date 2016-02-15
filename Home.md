@@ -1,0 +1,1 @@
+Die Berufsrouten sind während einer Educaching-Fortbildung in Hattingen entstanden. Der Cache ist bisher nie von Schüler_innen gespielt worden sondern nur von den Erstellenden selbst. Es gibt also noch genug zu dokumentieren, sobald ihr es das erste mal durchgeführt habt.
